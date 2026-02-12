@@ -4,13 +4,13 @@ import { getFirestore } from "firebase/firestore";
 // import ReactNativeAsyncStorage from '@react-native-async-storage/async-storage';
 
 const firebaseConfig = {
-    projectId: "hvac-crm-dave-2026",
-    appId: "1:691783221453:android:64187487a0f965f3e5e984", // Use Android App Id for mobile if needed, or stick to a single project config
-    storageBucket: "hvac-crm-dave-2026.firebasestorage.app",
-    apiKey: "AIzaSyBlBybN47saEqyD-KFitMZ4vH-LPg25AKs",
-    authDomain: "hvac-crm-dave-2026.firebaseapp.com",
-    messagingSenderId: "691783221453",
-    projectNumber: "691783221453",
+    projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
+    appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID,
+    storageBucket: process.env.EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET,
+    apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
+    authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN,
+    messagingSenderId: process.env.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+    projectNumber: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_NUMBER,
 };
 
 const app = getApps().length > 0 ? getApp() : initializeApp(firebaseConfig);
